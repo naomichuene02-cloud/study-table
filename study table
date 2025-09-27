@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<boder="1>
+<h3>study table</h3>
+
+,<table>
+  
+  <tr bg = "lightblue">
+
+    <th>monday</th>
+    <th>tuesday</th>
+    <th>wednesday</th>
+    <th>thursday</th>
+    <th>friday</th>
+    <th>saturday</th>
+    <th>sunday</th>   
+
+      
+  </tr>
+  
+<Tr bg = "lightgreen">
+
+
+  
+    <td>math</td>
+    <td>science</td>
+    <td>history</td>
+    <td>geography</td>
+    <td>english</td>
+    <td>art</td>
+    <td>computer science</td>
+
+</Tr>
+<tr>
+
+  
+  <tr>
+    <td>very importent</td>
+    <td>very importent</td>
+    <td>not importent</td>
+    <td>not importent</td>
+    <td>very importent</td>
+    <td>not importent</td>
+  </tr>
+  <tr>
+    <td>i like it</td>
+    <td>i like it</td>
+    <td>i dont like it</td>
+    <td>i dont like it</td>
+    <td>i like it</td>
+    <td>i dont like it</td>
+  </tr>
+  
+  <tr>
+
+    <td>i am good at it</td>
+    <td>i am good at it</td>
+    <td>i am not good at it</td>
+    <td>i am not good at it</td>
+    <td>i am good at it</td>
+    <td>i am not good at it</td>
+
+</tr>
+</table>
+    
+  
+  
+      
+<style>
+    table, th, td {
+        border: 1px solid black;
+        border-collapse: collapse;
+    }
+    th, td {
+        padding: 10px;
+    }
